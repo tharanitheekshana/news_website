@@ -1,0 +1,259 @@
+/* ==============================
+    General Styles
+============================== */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 50px auto;
+}
+
+/* ==============================
+    Header Styles
+============================== */
+header {
+    background: #333;
+    color: #fff;
+    padding: 20px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: #ffcc00;
+}
+
+/* ==============================
+    Footer Styles
+============================== */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 50px;
+}
+
+/* ==============================
+    Buttons
+============================== */
+button, .btn-home, .btn-admin, .action-btn, .back-home, .card a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #333;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover,
+.btn-home:hover,
+.btn-admin:hover,
+.action-btn:hover,
+.back-home:hover,
+.card a:hover {
+    background: #555;
+}
+
+/* ==============================
+    News Items
+============================== */
+.news-item {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.news-item:hover {
+    transform: translateY(-5px);
+}
+
+.news-item h3 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.news-item small {
+    color: #777;
+}
+
+.news-item p {
+    line-height: 1.6;
+    margin-top: 10px;
+}
+
+/* ==============================
+    Forms
+============================== */
+input[type=text],
+input[type=password],
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+form button {
+    width: 100%;
+}
+
+/* ==============================
+    Login & Admin Forms
+============================== */
+.login-container,
+.container form {
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    max-width: 450px;
+    margin: 50px auto;
+}
+
+.login-container h2,
+.container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.error {
+    color: red;
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.message {
+    text-align: center;
+    font-weight: bold;
+    color: green;
+    margin-bottom: 15px;
+}
+
+/* ==============================
+    Dashboard Cards
+============================== */
+.dashboard-cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.card {
+    background: #fff;
+    width: 250px;
+    margin: 10px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* ==============================
+    Tables
+============================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+th {
+    background: #333;
+    color: #fff;
+}
+
+tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+tr:hover {
+    background: #ececec;
+}
+
+.action-btn {
+    padding: 6px 12px;
+    background: #333;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-right: 5px;
+    transition: background 0.3s;
+}
+
+.action-btn:hover {
+    background: #555;
+}
+
+/* ==============================
+    Responsive
+============================== */
+@media (max-width: 768px){
+    .dashboard-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header nav a {
+        margin: 10px;
+    }
+
+    .news-item, .container, .login-container {
+        width: 90%;
+        margin: 20px auto;
+    }
+}
